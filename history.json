@@ -1070,13 +1070,19 @@
         "status": 200,
         "latency_ms": 221,
         "last_check": "2026-12-27 10:45:53 KST"
+      },
+      {
+        "is_up": true,
+        "status": 200,
+        "latency_ms": 145,
+        "last_check": "2026-12-27 16:52:05 KST"
       }
     ],
     "is_up": true,
     "status": 200,
-    "latency_ms": 221,
+    "latency_ms": 145,
     "fail_count": 0,
-    "last_check": "2026-12-27 10:45:53 KST"
+    "last_check": "2026-12-27 16:52:05 KST"
   },
   "양준혁의 실험실 (Lab Portal)": {
     "url": "https://www.yangjunman.com/lab",
@@ -2149,13 +2155,19 @@
         "status": 200,
         "latency_ms": 159,
         "last_check": "2026-12-27 10:45:53 KST"
+      },
+      {
+        "is_up": true,
+        "status": 200,
+        "latency_ms": 229,
+        "last_check": "2026-12-27 16:52:05 KST"
       }
     ],
     "is_up": true,
     "status": 200,
-    "latency_ms": 159,
+    "latency_ms": 229,
     "fail_count": 0,
-    "last_check": "2026-12-27 10:45:53 KST"
+    "last_check": "2026-12-27 16:52:05 KST"
   },
   "회의록 만들기 (홈서버 AI 음성 전사·요약)": {
     "url": "https://lab.yangjunman.com/minutes/",
@@ -3228,13 +3240,19 @@
         "status": "DOWN",
         "latency_ms": 59,
         "last_check": "2026-12-27 10:45:53 KST"
+      },
+      {
+        "is_up": false,
+        "status": "DOWN",
+        "latency_ms": 85,
+        "last_check": "2026-12-27 16:52:05 KST"
       }
     ],
     "is_up": false,
     "status": "DOWN",
-    "latency_ms": 59,
-    "fail_count": 14,
-    "last_check": "2026-12-27 10:45:53 KST"
+    "latency_ms": 85,
+    "fail_count": 15,
+    "last_check": "2026-12-27 16:52:05 KST"
   },
   "Windows Server AD 랩 (권한 격리 실습 포털)": {
     "url": "https://lab.yangjunman.com/winlab/",
@@ -4307,13 +4325,19 @@
         "status": "DOWN",
         "latency_ms": 77,
         "last_check": "2026-12-27 10:45:53 KST"
+      },
+      {
+        "is_up": false,
+        "status": "DOWN",
+        "latency_ms": 48,
+        "last_check": "2026-12-27 16:52:05 KST"
       }
     ],
     "is_up": false,
     "status": "DOWN",
-    "latency_ms": 77,
-    "fail_count": 14,
-    "last_check": "2026-12-27 10:45:53 KST"
+    "latency_ms": 48,
+    "fail_count": 15,
+    "last_check": "2026-12-27 16:52:05 KST"
   },
   "Token Savings Benchmark (대시보드)": {
     "url": "https://yangjunman.github.io/claude-code-token-savings-benchmark/web/#overview",
@@ -5386,13 +5410,19 @@
         "status": 200,
         "latency_ms": 160,
         "last_check": "2026-12-27 10:45:53 KST"
+      },
+      {
+        "is_up": true,
+        "status": 200,
+        "latency_ms": 83,
+        "last_check": "2026-12-27 16:52:05 KST"
       }
     ],
     "is_up": true,
     "status": 200,
-    "latency_ms": 160,
+    "latency_ms": 83,
     "fail_count": 0,
-    "last_check": "2026-12-27 10:45:53 KST"
+    "last_check": "2026-12-27 16:52:05 KST"
   },
   "내 집 찾기 (Search Auction 경매 지도 검색)": {
     "url": "https://yangjunman-auction.vercel.app/",
@@ -6465,12 +6495,18 @@
         "status": 200,
         "latency_ms": 56,
         "last_check": "2026-12-27 10:45:53 KST"
+      },
+      {
+        "is_up": true,
+        "status": 200,
+        "latency_ms": 102,
+        "last_check": "2026-12-27 16:52:05 KST"
       }
     ],
     "is_up": true,
     "status": 200,
-    "latency_ms": 56,
+    "latency_ms": 102,
     "fail_count": 0,
-    "last_check": "2026-12-27 10:45:53 KST"
+    "last_check": "2026-12-27 16:52:05 KST"
   }
 }
